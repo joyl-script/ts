@@ -1,0 +1,96 @@
+.welcome {
+  background-image: url('/img/847664e9ad81304d519aa072cd044e24d2e37fe0.jpg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  width: 100%;
+  min-height: 756px; /* или любая другая фиксированная высота */
+
+}
+
+.welcome__container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+
+
+.welcome-content {
+  padding: 20px 124px;
+  background: linear-gradient(to right, #00000000,#000000,#000000,#00000000);
+  margin-top: 63px;
+}
+
+@media (max-width: 934px) {
+  .welcome-content {
+    padding: 20px 50px;
+  }
+}
+@media (max-width: 650px) {
+  .welcome-content {
+    padding: 20px 20px;
+    margin-top: 30px;
+  }
+}
+
+.welcome-content__title {
+  font-family: 'Haval', sans-serif;
+font-weight: 500;
+font-size: 40px;
+line-height: 55px;
+color: #fff;
+
+}
+
+@media (max-width: 934px) {
+  .welcome-content__title {
+    font-size: 30px;
+  }
+}
+@media (max-width: 650px) {
+  .welcome-content__title {
+    font-size: 20px;
+  }
+}
+
+.welcome-content__desc {
+  font-family: 'Haval', sans-serif;
+font-weight: 500;
+font-size: 40px;
+letter-spacing: 0%;
+text-align: center;
+color: #00CABF;
+}
+
+@media (max-width: 934px) {
+  .welcome-content__desc {
+    font-size: 30px;
+  }
+}
+@media (max-width: 650px) {
+  .welcome-content__desc {
+    font-size: 20px;
+  }
+}
+
+.button {
+font-family: 'Haval', sans-serif;
+font-weight: 500;
+font-size: 16px;
+vertical-align: middle;
+text-transform: uppercase;
+color: #fff;
+padding: 21px 22px;
+background-color: #00CABF;
+margin-top: 24px;
+}
+
+@media (max-width: 934px) {
+  .button {
+    padding: 18px 18px;
+    font-size: 14px;
+    margin-bottom: 20px;
+  }
+}

@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/header.css">
+  <link rel="stylesheet" href="css/welcome.css">
+  <link rel="stylesheet" href="css/timer.css">
+  <link rel="stylesheet" href="css/car.css">
+  <link rel="stylesheet" href="css/modal.css">
+  <title>HAVAL</title>
+  <script src="js/main.js" defer></script>
+</head>
+
+<body>
+
+  <header class="header">
+    <div class="prev-header">
+      <div class="container prev-header__container">
+        <div class="logo">
+          <div class="logo-haval">
+            <a href="#"><img src="icons/logo1.png.svg" alt="haval" class="logo-haval__img"></a>
+          </div>
+          <a href="#"><img src="icons/logo2.png.svg" alt=""></a>
+        </div>
+
+        <div class="tel">
+          <img src="icons/тел.svg" alt="">
+          <a class="tel__link" href="#">+7 (495) 755 99 90</a>
+        </div>
+
+        <div class="location">
+          <img src="icons/div.top_addr.svg" alt="">
+          <a href="#" class="location__desc">МО, г. Химки, Ленинградское ш., вл.14 стр.1 <br>
+            Часы работы с 09:00 до 21:00</a>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="next-header">
+      <div class="container next-header__container">
+        <div class="next-header-marka">
+          <a href="#" class="next-header-marka__desc">M6</a>
+          <a href="#" class="next-header-marka__desc">DARGO X</a>
+          <a href="#" class="next-header-marka__desc">DARGO</a>
+          <a href="#" class="next-header-marka__desc">JOLION</a>
+          <a href="#" class="next-header-marka__desc">F7x</a>
+          <a href="#" class="next-header-marka__desc">F7</a>
+          <a href="#" class="next-header-marka__desc">H9</a>
+          <a href="#" class="next-header-marka__desc">GWM Poer</a>
+          <a href="#" class="next-header-marka__desc">GWM Poer KINGKONG</a>
+        </div>
+
+        <div class="next-header-kategory">
+          <a href="#" class="next-header-kategory__desc">ПОДОБРАТЬ КОМПЛЕКТАЦИЮ</a>
+          <a href="#" class="next-header-kategory__desc">ТЕСТ-ДРАЙВ</a>
+          <a href="#" class="next-header-kategory__desc">КОНТАКТЫ</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="welcome">
+      <div class="container welcome__container">
+        <div class="welcome-content">
+          <h1 class="welcome-content__title">Увеличиваем выгоды на HAVAL</h1>
+          <p class="welcome-content__desc">в Химках к Чёрной пятнице!</p>
+        </div>
+        <button id="button-modal" class="button button-hover-blue">Зафиксировать условия</button>
+        <div id="overlay" class="overlay"></div>
+        <div class="modal">
+          <div id="modal" class="modal-window">
+            <label class="modal-window__text" for="">Номер телефона</label>
+            <input class="modal-window__input" type="tel" placeholder="Телефон">
+            <button id="submit" class="modal-window__button button-hover-blue">Отправить</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="timer">
+      <div class="container timer__container">
+        <div class="timer-clock">
+          <h2 class="timer-clock__title">Оставьте заявку и зафиксируйте условия</h2>
+          <!-- Sinoby Timer -->
+          <style>
+            /* Фиксирует высоту таймера до загрузки */
+            .sinoby-timer[data-sinoby-reserve="sinoby-d602r3"] {
+              display: block;
+              min-height: 114px;
+            }
+
+            @media (max-width:767px) {
+              .sinoby-timer[data-sinoby-reserve="sinoby-d602r3"] {
+                min-height: 83px;
+              }
+            }
+          </style>
+          <div class="sinoby-timer" data-sinoby-reserve="sinoby-d602r3" data-config='{
+  "type": "cyclic",
+  "preset": "rings-soft",
+  "schedule": {
+    "cyclePreset": "monthly"
+  },
+  "style": {
+    "digitColor": "#000000",
+    "labelSize": 18,
+    "labelGap": 0,
+    "labelColor": "#000000",
+    "separatorSize": 28,
+    "cardBackgroundColor": "#f8fafc",
+    "ringCurrentColor": "#cecccc",
+    "ringRemainingColor": "#00cabf",
+    "ringThickness": 7,
+    "ringRadius": 20
+  }
+}' data-lazy="true"></div>
+          <script src="//timer.sinoby.ru/public/assets/embed/timer-core.min.js?v=20260514a"></script>
+          <!-- /Sinoby Timer -->
+        </div>
+        <div id="overlay" class="overlay"></div>
+        <div class="modal">
+          <div id="modal" class="modal-window">
+            <label class="modal-window__text" for="">Номер телефона</label>
+            <input class="modal-window__input" type="tel" placeholder="Телефон">
+            <button id="submit" class="modal-window__button button-hover-blue">Отправить</button>
+          </div>
+        </div>
+        <button id="button-modal-second" class="button button-hover-blue">Зафиксировать условия</button>
+      </div>
+    </section>
+
+    <section class="car">
+      <div class="container car__container">
+        <div class="car-haval">
+          <div class="car-stock-m6">
+            <h3 class="car-stock-m6__title">В наличии <br>
+              <span class="car-stock-m6__span">21 автомобиль</span>
+            </h3>
+          </div>
+          <div class="car-haval-content">
+            <div class="car-haval-header">
+              <h2 class="car-haval-header__title">HAVAL M6</h2>
+              <div class="car-haval-test">
+                <img class="car-haval-test__img" src="icons/solar_pen-linear.svg" alt="pen">
+                <a href="#" class="car-haval-test__desc">Записаться <br> на тест-драйв</a>
+              </div>
+            </div>
+            <p class="car-haval-header__price">Выгода до <span class="car-haval-header__span"> 410 000 ₽</span></p>
+            <img id="car-img" class="car-haval-header__img" src="img/grayCar.png" alt="">
+
+          </div>
+          <div class="car-haval-color">
+            <button id="color-black" class="car-haval__button-black btn-color"></button>
+            <button id="color-white" class="car-haval__button-white btn-color"></button>
+            <button id="color-gray" class="car-haval__button-gray btn-color"></button>
+          </div>
+
+          <div class="car-haval-advantages">
+            <div class="car-haval-left">
+              <div class="car-haval-advantages__cart">
+                <img class="car-advantages__img" src="icons/ion_pricetags-outline.svg" alt="outline">
+                <p class="car-advantages__desc">Выгода <br>
+                  по госпрограмме</p>
+              </div>
+              <div class="car-haval-advantages__cart">
+                <img class="car-advantages__img" src="icons/octicon_shield-check-24.svg" alt="outline">
+                <p class="car-advantages__desc">КАСКО в подарок</p>
+              </div>
+              <div class="car-haval-advantages__cart">
+                <img class="car-advantages__img" src="icons/ph_gift-light.svg" alt="outline">
+                <p class="car-advantages__desc">Доп.оборудование <br>
+                  на 100 000р в подарок</p>
+              </div>
+            </div>
+
+            <div class="car-haval-right">
+              <div class="car-haval-advantages__cart">
+                <img class="car-advantages__img" src="icons/ph_wallet-light.svg" alt="outline">
+                <p class="car-advantages__desc">Выгода <br>
+                  по госпрограмме</p>
+              </div>
+              <div class="car-haval-advantages__cart">
+                <img class="car-advantages__img" src="icons/car_ico8.svg.svg" alt="outline">
+                <p class="car-advantages__desc">КАСКО в подарок</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="cart-haval-button">
+            <button class="cart-haval-button__price button-hover-blue">Узнать стоимость</button>
+            <button class="cart-haval-button__credit button-hover-black">Рассчитать кредит</button>
+            <button class="cart-haval-button__equipment button-hover-white">Подобрать комплектацию</button>
+          </div>
+        </div>
+
+
+
+        <div class="car-haval">
+          <div class="car-stock-dargo">
+            <h3 class="car-stock-dargo__title">В наличии</h3>
+          </div>
+          <div class="car-haval-content">
+            <div class="car-haval-header">
+              <h2 class="car-haval-header__title">HAVAL DARGO X</h2>
+              <div class="car-haval-test">
+                <img class="car-haval-test__img" src="icons/solar_pen-linear.svg" alt="pen">
+                <a href="#" class="car-haval-test__desc">Записаться <br> на тест-драйв</a>
+              </div>
+            </div>
+            <p class="car-haval-header__price">Выгода до <span class="car-haval-header__span"> 320 000 ₽</span></p>
+            <img id="car-second-img" class="car-haval-header__img"
+              src="img/1766c1e475ea5ba9a0890a344bdb4521b047016d.png" alt="">
+
+          </div>
+          <div class="car-haval-color">
+            <button id="car-sacond-black" class="car-haval__button-black btn-color"></button>
+            <button id="car-sacond-white" class="car-haval__button-white btn-color"></button>
+            <button id="car-sacond-gray" class="car-haval__button-gray btn-color"></button>
+            <button id="car-sacond-red" class="car-haval__button-red btn-color"></button>
+          </div>
+
+          <div class="car-haval-advantages">
+            <div class="car-haval-left">
+              <div class="car-haval-advantages__cart">
+                <img class="car-advantages__img" src="icons/ion_pricetags-outline.svg" alt="outline">
+                <p class="car-advantages__desc">Выгода <br>
+                  по госпрограмме</p>
+              </div>
+              <div class="car-haval-advantages__cart">
+                <img class="car-advantages__img" src="icons/octicon_shield-check-24.svg" alt="outline">
+                <p class="car-advantages__desc">КАСКО в подарок</p>
+              </div>
+              <div class="car-haval-advantages__cart">
+                <img class="car-advantages__img" src="icons/ph_gift-light.svg" alt="outline">
+                <p class="car-advantages__desc">Доп.оборудование <br>
+                  на 100 000р в подарок</p>
+              </div>
+            </div>
+
+            <div class="car-haval-right">
+              <div class="car-haval-advantages__cart">
+                <img class="car-advantages__img" src="icons/ph_wallet-light.svg" alt="outline">
+                <p class="car-advantages__desc">Выгода <br>
+                  по госпрограмме</p>
+              </div>
+              <div class="car-haval-advantages__cart">
+                <img class="car-advantages__img" src="icons/car_ico8.svg.svg" alt="outline">
+                <p class="car-advantages__desc">КАСКО в подарок</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="cart-haval-button">
+            <button class="cart-haval-button__price button-hover-blue">Узнать стоимость</button>
+            <button class="cart-haval-button__credit button-hover-black">Рассчитать кредит</button>
+            <button class="cart-haval-button__equipment button-hover-white">Подобрать комплектацию</button>
+          </div>
+        </div>
+
+
+
+
+      </div>
+    </section>
+  </main>
+</body>
+
+</html>

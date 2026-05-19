@@ -1,0 +1,283 @@
+.car {
+  margin-top: 56px;
+}
+
+.car__container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+@media (max-width:1223px) {
+  .car__container {
+  flex-wrap: wrap;
+  }
+}
+
+
+.car-haval {
+  background-color: #F3F3F3;
+  padding: 40px;
+  position: relative;
+
+}
+
+@media (max-width: 650px) {
+  .car-haval {
+  padding: 20px;
+  }
+}
+
+.car-stock-m6 {
+  background-color: #00CABF;
+  padding: 7px 22px;
+  position: absolute;
+  top: -23px;
+  right: 42px;
+
+}
+
+.car-stock-dargo {
+  background-color: #00CABF;
+  padding: 7px 22px;
+  position: absolute;
+  top: -15px;
+  right: 42px;
+
+}
+
+.car-stock-m6__title {
+  font-family: 'Haval',sans-serif;
+font-weight: 500;
+font-size: 12px;
+text-transform: uppercase;
+color: #fff;
+text-align: center;
+}
+
+.car-stock-dargo__title {
+  font-family: 'Haval',sans-serif;
+font-weight: 500;
+font-size: 12px;
+text-transform: uppercase;
+color: #fff;
+text-align: center;
+}
+
+.car-stock-m6__span {
+    font-family: 'Haval',sans-serif;
+font-weight: 500;
+font-size: 12px;
+text-transform: uppercase;
+color: #000;
+}
+
+.car-haval-content {
+background-color: #fff;
+padding: 24px;
+border: 1px solid #E7E7E7;
+}
+
+@media (max-width: 650px) {
+  .car-haval-content {
+  padding: 15px;
+  }
+}
+
+.car-haval-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.car-haval-header__title {
+font-family: 'Haval',sans-serif;
+font-weight: 500;
+font-size: 22px;
+line-height: 30.6px;
+color: #000;
+
+}
+
+.car-haval-test {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.car-haval-test__img {
+  padding: 6px;
+  background-color: #00CABF;
+  border-radius: 20px;
+}
+
+.car-haval-header__desc {
+  font-family: 'Haval',sans-serif;
+font-weight: 300;
+font-size: 20px;
+color: #000;
+}
+
+.car-haval-header__span {
+  font-family: 'Haval',sans-serif;
+font-weight: 500;
+font-size: 20px;
+color: #00CABF;
+}
+
+.car-haval-header__img {
+  margin-top: 13px;
+  width: 467px;
+  height: 239px;
+}
+
+@media (max-width: 650px) {
+  .car-haval-header__img {
+
+    width: 350px;
+    height: 170px;
+  }
+}
+@media (max-width: 450px) {
+  .car-haval-header__img {
+
+    width: 250px;
+    height: 140px;
+  }
+}
+
+
+.car-haval-color {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  margin-top: 32px;
+}
+
+@media (max-width: 650px) {
+  .car-haval-color {
+   margin-top: 20px;
+  }
+}
+
+.car-haval__button-black {
+  background-color: #000;
+  padding: 16px;
+  border-radius: 50px;
+}
+.car-haval__button-white {
+  background-color: #E7E7E7;
+  padding: 16px;
+  border-radius: 50px;
+}
+.car-haval__button-gray {
+  background-color: #A1A1A1;
+  padding: 16px;
+  border-radius: 50px;
+}
+.car-haval__button-red {
+  background-color: #A13A21;
+  padding: 16px;
+  border-radius: 50px;
+}
+
+.car-advantages__img {
+  background-color: #000;
+  border-radius: 20px;
+  padding: 6px;
+  width: 30px;
+  height: 30px;
+  transition: background-color 0.3s ease;
+  cursor: pointer;
+}
+
+.car-advantages__img:hover {
+  background-color: #00CABF;
+
+}
+
+
+.car-haval-advantages {
+  display: flex;
+  justify-content: space-between;
+}
+
+@media (max-width: 650px) {
+  .car-haval-advantages {
+  flex-wrap: wrap;
+  }
+}
+
+
+.car-haval-advantages__cart {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+@media (max-width: 650px) {
+  .car-haval-advantages__cart {
+   margin-top: 10px;
+  }
+}
+
+
+.cart-haval-button {
+  display: grid;
+  margin-top: 32px;
+}
+
+.cart-haval-button__price {
+  background-color: #00CABF;
+  padding: 18px 0;
+  width: 100%;
+  font-family: 'Haval',sans-serif;
+font-weight: 500;
+font-size: 13.56px;
+text-transform: uppercase;
+color: #fff;
+}
+
+@media (max-width: 650px) {
+  .cart-haval-button__price {
+     padding: 15px 0;
+  }
+}
+
+.cart-haval-button__credit {
+  background-color: #000;
+  padding: 18px 0;
+  width: 100%;
+  font-family: 'Haval',sans-serif;
+font-weight: 500;
+font-size: 13.56px;
+text-transform: uppercase;
+color: #fff;
+margin-top: 10px;
+}
+
+@media (max-width: 650px) {
+  .cart-haval-button__credit  {
+     padding: 15px 0;
+  }
+}
+
+.cart-haval-button__equipment {
+  border: 1px solid #000;
+  padding: 18px 0;
+  width: 100%;
+  font-family: 'Haval',sans-serif;
+font-weight: 500;
+font-size: 13.56px;
+text-transform: uppercase;
+color: #000;
+margin-top: 10px;
+}
+
+@media (max-width: 650px) {
+  .cart-haval-button__equipment  {
+     padding: 15px 0;
+  }
+}

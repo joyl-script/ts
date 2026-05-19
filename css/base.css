@@ -1,0 +1,111 @@
+@font-face {
+    font-family: 'Haval';
+    src: url('Haval-Regular.eot');
+    src: local('Haval Regular'), local('Haval-Regular'),
+        url('Haval-Regular.eot?#iefix') format('embedded-opentype'),
+        url('Haval-Regular.woff2') format('woff2'),
+        url('Haval-Regular.woff') format('woff'),
+        url('Haval-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Haval';
+    src: url('Haval-Medium.eot');
+    src: local('Haval Medium'), local('Haval-Medium'),
+        url('Haval-Medium.eot?#iefix') format('embedded-opentype'),
+        url('Haval-Medium.woff2') format('woff2'),
+        url('Haval-Medium.woff') format('woff'),
+        url('Haval-Medium.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Haval';
+    src: url('Haval-MediumSlanted.eot');
+    src: local('Haval MediumSlanted'), local('Haval-MediumSlanted'),
+        url('Haval-MediumSlanted.eot?#iefix') format('embedded-opentype'),
+        url('Haval-MediumSlanted.woff2') format('woff2'),
+        url('Haval-MediumSlanted.woff') format('woff'),
+        url('Haval-MediumSlanted.ttf') format('truetype');
+    font-weight: 500;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Haval';
+    src: url('Haval-Light.eot');
+    src: local('Haval Light'), local('Haval-Light'),
+        url('Haval-Light.eot?#iefix') format('embedded-opentype'),
+        url('Haval-Light.woff2') format('woff2'),
+        url('Haval-Light.woff') format('woff'),
+        url('Haval-Light.ttf') format('truetype');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+body {
+    font-family: 'Haval', sans-serif;
+    font-weight: normal;  /* или 400 */
+    font-style: normal;
+}
+
+.container {
+  max-width: 1170px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+
+a {
+    transition: all 0.3s ease;
+}
+
+a:hover {
+    color: #00CABF;
+}
+
+.button-hover-blue {
+    transition: all 0.3s ease;
+}
+.button-hover-blue:hover {
+background-color: #03b3aa;
+transform: scale(1.03);
+border-radius: 5px;
+cursor: pointer;
+}
+
+.button-hover-black {
+    transition: all 0.3s ease;
+}
+.button-hover-black:hover {
+background-color: #303030;
+transform: scale(1.03);
+border-radius: 5px;
+cursor: pointer;
+}
+
+
+.button-hover-white {
+    transition: all 0.3s ease;
+}
+.button-hover-white:hover {
+transform: scale(1.03);
+border-radius: 5px;
+cursor: pointer;
+}
+
+.btn-color {
+  transition: box-shadow 0.3s ease; 
+}
+
+.btn-color:hover {
+  box-shadow: 0px 0px 5px 2px rgba(161, 161, 161, 0.8); /* Добавлены px и скорректирована прозрачность */
+  cursor: pointer;
+}

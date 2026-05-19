@@ -1,0 +1,148 @@
+.header {
+  background-color: #000000;
+  padding: 14px 0 0 0;
+
+
+}
+
+.prev-header {
+  padding: 0 0 14px 0;
+  border-bottom: 1px solid #FFFFFF33;
+
+}
+
+.prev-header__container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+@media (max-width: 650px) {
+  .prev-header__container {
+    justify-content: center;
+  }
+}
+
+
+.logo {
+  display: flex;
+  align-items: flex-end;
+  gap: 30px;
+}
+
+.logo-haval {
+  position: relative; 
+}
+
+
+.logo-haval__img {
+  display: block; 
+}
+
+.logo-haval::before {
+  content: '';
+  position: absolute;
+  right:  -16px;
+  top: 80%;
+  transform: translateY(-50%);
+  width: 2px;
+  height: 22px;
+  background-color: rgb(255, 255, 255);
+}
+
+.tel {
+display: flex;
+align-items: center;
+gap: 10px;
+}
+
+@media (max-width: 934px) {
+  .tel {
+    display: none;
+  }
+}
+
+.tel__link {
+font-family: 'Haval', sans-serif;
+font-weight: 500;
+font-size: 15px;
+color: #fff;
+}
+
+.location {
+  display: flex;
+  gap: 10px;
+}
+
+@media (max-width: 650px) {
+  .location {
+    display: none;
+  }
+}
+
+
+.location__desc {
+font-family: 'Haval', sans-serif;;
+font-weight: 400;
+font-size: 12px;
+color: #fff;
+}
+
+/* next-header */
+
+.next-header {
+  display: flex;
+  padding: 10px 0 ;
+}
+
+.next-header__container {
+  display: flex;
+  gap: 100px;
+}
+
+@media (max-width: 934px) {
+  .next-header__container {
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
+.next-header-marka {
+  display: flex;
+  gap: 14px;
+}
+
+@media (max-width: 650px) {
+  .next-header-marka {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
+.next-header-marka__desc {
+font-weight: 500;
+font-size: 10.66px;
+color: #fff;
+
+}
+
+.next-header-kategory {
+  display: flex;
+  gap: 13px;
+}
+
+@media (max-width: 650px) {
+  .next-header-kategory{
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
+
+.next-header-kategory__desc {
+  font-family: 'Haval' , sans-serif;
+font-weight: 500;
+font-size: 10.66px;
+color: #fff;
+}
